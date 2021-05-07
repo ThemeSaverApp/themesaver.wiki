@@ -1,7 +1,7 @@
 Here is a quick overview of how the different features of Theme Saver work:
 
 ### Saving Slot
-The different rice are saved in something called a slot. A slot is nothing but a folder in  '~/ThemeSaver/Slots' which stores the configs.
+The different rice are saved in something called a slot. A slot is nothing but a folder in  `~/ThemeSaver/Slots` which stores the configs.
 
 ### Loading Slot
 The program copies the config files into their required places and refreshes the desktop so that the configs are loaded.
