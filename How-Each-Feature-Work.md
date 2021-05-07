@@ -10,7 +10,7 @@ The program copies the config files into their required places and refreshes the
 Deleting slot just deletes the specific slot folder for the rice.
 
 ### Listing Slots
-It just prints the formatted output of `os.listdir('~/ThemeSaver/Slots')` or in bash language `themesaver ls`
+It just prints the formatted output of `os.listdir('~/ThemeSaver/Slots')` or in bash language `ls ~/ThemeSaver/Slots`
 
 ### Exporting Slot
 The program exports a slot in the form of a `.tar.gz` file which can be imported on your other devices using the ThemeSaver app. You may ask why cant you just copy paste the slot ? Well the reason you cant do that it the themes and icons used in the rice may not be present in the other device thats why the program will go through the config files find which themes and icons are being use and stored them in a folder and finall compresses them into a `.tar.gz` file.
