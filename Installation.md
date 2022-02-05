@@ -1,3 +1,5 @@
+# Installing ThemeSaver
+
 There are two ways to install Theme Saver:
 1. Run the bash script in a terminal
 
