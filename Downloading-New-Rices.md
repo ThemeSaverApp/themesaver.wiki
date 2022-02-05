@@ -23,5 +23,5 @@ Once you have the link you need to go to `Import Slot -> Shop -> Download Slot`.
 ### Paste the link in the input and click on download slot
 <img src="Screenshots/DownloadSlot.png">
 
-And thats it you are done. If you click on load slots you will find the slot.
+And thats it you are done. If you click on load slots you will find the Rice.
 <hr>
