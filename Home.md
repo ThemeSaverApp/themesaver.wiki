@@ -8,7 +8,7 @@
 
 # Index
 - [Installation](./Install)
-- [Configuring Theme Saver](./Configuration.md)
+- [Configuring Theme Saver](./Configuration)
 - [Installing Rice From Shop](./DownloadingRices)
 - [Submitting Rice To Shop](./SubmittingRice)
 - [Under The Hood](./Functioning)
